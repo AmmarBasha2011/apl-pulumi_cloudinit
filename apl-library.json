@@ -1,0 +1,20 @@
+{
+  "name": "pulumi_cloudinit",
+  "package": "pulumi-cloudinit",
+  "version": "1.0.0",
+  "title": "مكتبة pulumi_cloudinit للغة APL",
+  "description": "مكتبة pulumi_cloudinit للغة APL. كلمات عربية للغة APL تلف حزمة pulumi_cloudinit.",
+  "entry": "pulumi_cloudinit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulumi-cloudinit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulumi_cloudinit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulumi_cloudinit"
+}

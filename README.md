@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة pulumi_cloudinit للغة APL
 
 مكتبة pulumi_cloudinit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pulumi_cloudinit`.
